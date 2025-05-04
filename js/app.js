@@ -23,16 +23,16 @@
 // **Бургер-меню**
 // Додає клас .active для елементів .header__burger і .header__nav при кліку.
 // Інструкція: https://andreyk1n.github.io/starter-theme-docs/burger_menu.html
-import { initBurgerMenu } from './functions/initBurgerMenu.js';
-initBurgerMenu(); // Ініціалізація бургер-меню
+// import { initBurgerMenu } from './functions/initBurgerMenu.js';
+// initBurgerMenu(); // Ініціалізація бургер-меню
 // ==============================================================================================
 
 // ==============================================================================================
 // **Аккордіон**
 // Додає функціонал аккордіонів для приховування та розгортання контенту.
 // Інструкція: https://andreyk1n.github.io/starter-theme-docs/accordion.html
-import { initAccordion } from './functions/accordion.js';
-initAccordion(); // Ініціалізація аккордіонів
+// import { initAccordion } from './functions/accordion.js';
+// initAccordion(); // Ініціалізація аккордіонів
 // **Примітка**: Не забудьте підключити стилі для аккордіону окремо.
 // ==============================================================================================
 
@@ -91,6 +91,3 @@ initAccordion(); // Ініціалізація аккордіонів
 // import { toggleActive } from './functions/toggleActive.js';
 // toggleActive(); // Ініціалізація функції
 // ==============================================================================================
-
-
-window.addEventListener('scroll', () => document.querySelector('.header').classList.toggle('header--scrolled', window.scrollY > 0));
